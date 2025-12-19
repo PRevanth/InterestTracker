@@ -1,0 +1,77 @@
+##########################
+# Xcode
+##########################
+
+# User settings
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode workspace autosaved state
+*.xcuserstate
+
+# Derived data
+DerivedData/
+
+# Build products
+build/
+Build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+##########################
+# Swift Package Manager
+##########################
+.swiftpm/
+.build/
+Artifacts/
+
+##########################
+# CocoaPods
+##########################
+# Uncomment these if using CocoaPods
+# Pods/
+# Podfile.lock
+
+##########################
+# Carthage
+##########################
+# Carthage/Build/
+
+##########################
+# fastlane
+##########################
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+##########################
+# Playgrounds
+##########################
+timeline.xctimeline
+playground.xcworkspace
+
+##########################
+# Archives & Symbols
+##########################
+*.xcarchive
+*.dSYM
+*.bcsymbolmap
+
+##########################
+# General
+##########################
+*.swp
+*.lock
+*.DS_Store
+*.tmp
+*.orig
+*.rej
+
+##########################
+# Simulator
+##########################
+*.simdevicetype
+*.simruntime
